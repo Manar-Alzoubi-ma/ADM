@@ -16,7 +16,7 @@ const glassPanel =
   "rounded-3xl border border-white/40 bg-white/60 p-6 shadow-lg shadow-slate-900/10 backdrop-blur-2xl transition-colors duration-300 dark:border-slate-700/60 dark:bg-slate-900/55";
 
 export default function NaturalBurial() {
-  // ---------- AUDIO STATE (HEADER ONLY) ----------
+  // ---------- AUDIO STATE ----------
   const [isSpeaking, setIsSpeaking] = useState(false);
   const synthesizerRef = useRef(null);
   const playerRef = useRef(null);

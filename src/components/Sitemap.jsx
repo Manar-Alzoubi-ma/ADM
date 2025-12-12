@@ -633,6 +633,7 @@ export default function Sitemap() {
 
         {/* STATIC MAP */}
         <MapContainer
+          data-cy="map-container"
           key={viewMode}
           center={center}
           bounds={activeBounds || undefined}
